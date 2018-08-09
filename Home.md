@@ -2,7 +2,7 @@
 
 ## [[Atribuções do Bolsista]]
 
-## [[Diários de Trabalho]]
+## [[Diário de Trabalho]]
 
 ## Revisão da Literatura
 * [[Retórica Procedural]]
