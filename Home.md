@@ -1,6 +1,6 @@
 Welcome to the PIBIC-JogosEducacionais wiki!
 
-Atribuções do Bolsista
+[Atribuções do Bolsista]
 
 O objetivo desse plano de trabalho é desenvolver a capacidade de desenvolvimento de jogos educacionais por meio de técnicas pré-estabelecidas, incluindo a capacidade de avaliar o resultado desses jogos.
 
