@@ -2,7 +2,8 @@
 
 Artigo da Jeannete Wing: **referência**
 
-* Abstração
-* Reconhecimento de Padrões
-* Decomposição de Problemas
-* Algoritmos
+
+1. Reconhecimento de Padrões
+1. Decomposição de Problemas
+1. Algoritmos
+1. Abstração
