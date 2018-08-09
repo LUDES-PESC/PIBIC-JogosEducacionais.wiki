@@ -1,1 +1,0 @@
-# Diário de Trabalho
