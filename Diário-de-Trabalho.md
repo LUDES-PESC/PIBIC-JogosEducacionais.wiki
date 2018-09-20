@@ -16,3 +16,19 @@ Após reunião com o professor Xexeo, decidi que o melhor seria criar um tutoria
 * (ii) Ação: Eu escolho alguns pontos e modifico o jogo para torná-lo mais divertido e eficaz.
 
 Acho importante que o produto esteja em uma versão satisfatória para ai sim ser testado por crianças, o verdadeiro público-alvo, creio.
+
+## Recapitulação
+Se passou muito tempo desde que eu escrevi o diário pela última vez. Bom, recapitulando tudo:
+* Mudamos a ideia e agora estamos focando em um jogo que visa em primeiro lugar ensinar como funcionam algoritmos - considerando um algoritmo como uma sequência de instruções.
+* O jogo vai ter algumas mecânicas que ensinem também paralelismo (comp. conc.).
+
+## 20/09 - Quinta-feira - Reunião LUDES
+Durante a parte da manhã trabalhei no que restava do GDD fazendo alguns sprites para ilustrar e também desenvolvi algumas mecânicas que estavam soltas. 
+
+Por enquanto o maior desafio tem sido não tornar maçante ao público um jogo que quer ensinar algo tão formal. Sinto que algumas coisas tem que ser muito simplificadas para ser bem fácil de crianças entenderem e acharem divertido, mas isso é delicado, pois algumas simplificações fazem a essência ser perdida.
+
+Algumas questões que foram levantadas na reunião:
+* O quanto a sorte influencia no jogo: um jogador pode montar um algoritmo pensando em uma solução e algo imprevisível acontecer e interromper sua execução? Na minha opinião isso vai contra a parte exata da programação. É como se o computador te obrigasse a tomar uma decisão e construir uma sequencia de instruções sem te dar todo o problema. Seria induzir ao erro quase.
+* Futuros passos para ensinar outras coisas além de algoritmos. Variáveis, Funções, etc.
+
+Foi decidido que eu ia fazer um protótipo para semana que vem.
