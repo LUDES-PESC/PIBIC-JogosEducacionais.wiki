@@ -1,4 +1,19 @@
 # Diário de Trabalho
+### 11/10/2018
+Reformulação dos sprites:
+
+![](https://i.imgur.com/lJKQLoz.png)
+
+Nesta semana foi feito planejamento dos algoritmos e arquitetura do sistema.
+
+![](https://i.imgur.com/Iz8vDtY.jpg)
+![](https://i.imgur.com/3OZ0Gtb.jpg)
+![](https://i.imgur.com/5iW2Arz.jpg)
+
+Sobre a estrutura da UI do jogo:
+
+![](https://i.imgur.com/PPRx94K.png)
+
 ### 10/10/2018
 Hoje foi dia de trabalhar no GDD e fazer tanto protótipo de tela quanto design de fases para testes. O foco é planejar bem o jogo antes de botar a mão na massa. Coloco aqui o planejamento:
 
