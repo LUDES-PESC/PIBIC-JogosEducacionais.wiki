@@ -1,5 +1,18 @@
-# Diário de Trabalho
-### 11/10/2018
+# Diário (Semanal) de Trabalho
+### 24/10/2018
+**Game Design**
+
+Não teve mudanças significativas no GD do jogo.
+
+**Programação**
+
+Esta semana tive problemas com tempo, mas consegui programar um sistema de seleção de comandos. O usuário pode selecionar um ou vários comandos. O sistema de mover as instruções já funciona, mas não pelo input do usuário. Futuramente o usuário poderá arrastar os comandos selecionados para alguma posição da lista de instruções.
+
+**Arte**
+
+Os sprites tiveram significativos avanços graças a Vinicius Garcia, meu amigo que está me ajudando na arte do jogo. Os sprites que ele fez estão [aqui](https://drive.google.com/folderview?id=1HEFpEFO49rkXn-RfSYTt_gti6MG6I2Sw), junto com alguns mockups do mapa.
+
+### 18/10/2018
 Reformulação dos sprites:
 
 ![](https://i.imgur.com/lJKQLoz.png)
