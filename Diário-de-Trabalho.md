@@ -3,6 +3,7 @@
 Com o final do período e o recesso de final de ano o projeto ficou um pouco parado, mas mesmo assim avanços significativos foram feitos.
 * Agora o jogo já mostra ao jogador o personagem andando, empurrando e olhando sem a ajuda do console criado.
 * O tiro e o cavar já foram implementados, só faltam as animações. Por enquanto é mostrado usando Console.
+
 Vou atualizar o planejamento e focar em terminar o jogo em janeiro, para não atrasar mais ainda o resto do projeto.
 
 ### 24/10/2018
